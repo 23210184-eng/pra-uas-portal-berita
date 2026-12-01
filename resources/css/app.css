@@ -1,0 +1,26 @@
+@import "tailwindcss";
+@import "flyonui/variants.css";
+
+@plugin "flyonui" {
+  themes: light --default;
+}
+
+@source "../../app/**/*.php";
+@source "../views/**/*.blade.php";
+@source "../js/**/*.js";
+
+@theme {
+    --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+}
+
+[data-theme="light"] {
+    --color-primary: #1e3a8a;
+    --color-secondary: #f97316;
+    --color-primary-content: #ffffff;
+    --color-secondary-content: #ffffff;
+    --color-accent: #facc15;
+    --color-accent-content: #000000;
+    --color-neutral: #f3f4f6;
+    --color-neutral-content: #000000;
+    --color-base-100: #ffffff;
+}
